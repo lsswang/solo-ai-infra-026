@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eco-abundance-signing"
+version = "1.0.0"
+description = "可复跑的生态群组丰度汇总、双实现对照与报告签发（合同 ECO-ABUNDANCE-CONTRACT/1.0.0）"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["eco_abundance"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[tool.unittest]
+start-dir = "tests"

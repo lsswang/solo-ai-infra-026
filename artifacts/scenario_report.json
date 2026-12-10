@@ -1,0 +1,987 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "check_id": "CONTRAST-01",
+      "measurements": {
+        "change_ci90_width_stable": 0.97008174538481,
+        "change_ci90_width_variable": 5.487611043735048,
+        "change_ci95_width_stable": 1.1559236954949286,
+        "change_ci95_width_variable": 6.538891868949423,
+        "change_delta_stable": 0.0,
+        "change_delta_variable": 0.0,
+        "explanation": "两资料每一档的整数计数均值都精确为 17（同均值）；STABLE 的群组水平跨时点基本固定，T01→T06 配对差仅由 ±1 抖动构成（+1×16 组、−2×8 组），配对变化标准误小；VARIABLE 保持每档同一组水平多重集，但组水平随时点置换轮转，T01→T06 配对差为 +8×12 组、−8×12 组，组内（跨时点）离散约为 STABLE 的4.9 倍，故变化的 95% 边界宽度约为 5.7 倍——区间区别完全由可核算的组内变化结构解释，而非样本量或均值差异。",
+        "passed": true,
+        "slot_means_stable": {
+          "T01": 17.0,
+          "T02": 17.0,
+          "T03": 17.0,
+          "T04": 17.0,
+          "T05": 17.0,
+          "T06": 17.0
+        },
+        "slot_means_variable": {
+          "T01": 17.0,
+          "T02": 17.0,
+          "T03": 17.0,
+          "T04": 17.0,
+          "T05": 17.0,
+          "T06": 17.0
+        },
+        "temporal_sd_ratio": 4.898979485566356,
+        "temporal_within_sd_stable": 0.894427190999916,
+        "temporal_within_sd_variable": 4.381780460041329,
+        "width_ratio_ci90_variable_over_stable": 5.656854249492381,
+        "width_ratio_ci95_variable_over_stable": 5.656854249492381
+      },
+      "passed": true,
+      "title": "同均值、不同组内变化 → 可解释的区间区别"
+    },
+    {
+      "check_id": "SCALE-01",
+      "factors": [
+        {
+          "alert_base": "action",
+          "alert_scaled": "action",
+          "factor": 7,
+          "recommend_base": true,
+          "recommend_scaled": true,
+          "relative_delta_abs_err": 1.3877787807814457e-17,
+          "relative_delta_base": 0.10952380952380954,
+          "relative_delta_scaled": 0.10952380952380952,
+          "relative_margin_abs_err": 1.3877787807814457e-17,
+          "scale_invariant": true,
+          "slot_checks": [
+            {
+              "max_abs_err": 2.842170943040401e-14,
+              "slot": "T01"
+            },
+            {
+              "max_abs_err": 2.842170943040401e-14,
+              "slot": "T02"
+            },
+            {
+              "max_abs_err": 2.842170943040401e-14,
+              "slot": "T03"
+            },
+            {
+              "max_abs_err": 2.842170943040401e-14,
+              "slot": "T04"
+            },
+            {
+              "max_abs_err": 2.842170943040401e-14,
+              "slot": "T05"
+            },
+            {
+              "max_abs_err": 2.842170943040401e-14,
+              "slot": "T06"
+            }
+          ],
+          "z_delta_over_se_base": 35.71867199955459,
+          "z_delta_over_se_scaled": 35.71867199955459,
+          "z_relative_err": 0.0
+        },
+        {
+          "alert_base": "action",
+          "alert_scaled": "action",
+          "factor": 13,
+          "recommend_base": true,
+          "recommend_scaled": true,
+          "relative_delta_abs_err": 1.3877787807814457e-17,
+          "relative_delta_base": 0.10952380952380954,
+          "relative_delta_scaled": 0.10952380952380952,
+          "relative_margin_abs_err": 1.3877787807814457e-17,
+          "scale_invariant": true,
+          "slot_checks": [
+            {
+              "max_abs_err": 0.0,
+              "slot": "T01"
+            },
+            {
+              "max_abs_err": 0.0,
+              "slot": "T02"
+            },
+            {
+              "max_abs_err": 0.0,
+              "slot": "T03"
+            },
+            {
+              "max_abs_err": 0.0,
+              "slot": "T04"
+            },
+            {
+              "max_abs_err": 0.0,
+              "slot": "T05"
+            },
+            {
+              "max_abs_err": 5.684341886080802e-14,
+              "slot": "T06"
+            }
+          ],
+          "z_delta_over_se_base": 35.71867199955459,
+          "z_delta_over_se_scaled": 35.71867199955458,
+          "z_relative_err": 1.98927534531228e-16
+        }
+      ],
+      "known_factor_note": "缩放因子为合同场景固定的 7 与 13；相对尺度=缩放估计/因子。",
+      "max_relative_metric_err": 1.98927534531228e-16,
+      "max_scale_roundtrip_mean_err": 3.552713678800501e-15,
+      "passed": true,
+      "title": "整体单位按已知因子缩放：换回相对尺度与报警级一致"
+    },
+    {
+      "audit_clean": {
+        "arbitrated_conflicts": 0,
+        "canonical_observations": 48,
+        "exact_duplicate_collapsed": 0,
+        "observation_ids": 48,
+        "observations_without_valid_version": 0,
+        "raw_rows": 48,
+        "superseded_excluded": 0,
+        "valid_rows": 48,
+        "void_excluded": 0
+      },
+      "audit_duplicate": {
+        "arbitrated_conflicts": 0,
+        "canonical_observations": 48,
+        "exact_duplicate_collapsed": 48,
+        "observation_ids": 48,
+        "observations_without_valid_version": 0,
+        "raw_rows": 96,
+        "superseded_excluded": 0,
+        "valid_rows": 96,
+        "void_excluded": 0
+      },
+      "check_id": "INV-01",
+      "ci_half_widths_bit_equal": true,
+      "empty_omit_ok": true,
+      "empty_omit_t04_status": "no_data",
+      "empty_void_ok": true,
+      "empty_void_t04_status": "no_data",
+      "exact_fingerprint_equal_after_duplicates": true,
+      "fingerprint_clean": "86c3f056b1cae336a450628542eea6b85cc05d222b8bfb9cf7effaa9c9bb54c0",
+      "fingerprint_duplicate_all": "86c3f056b1cae336a450628542eea6b85cc05d222b8bfb9cf7effaa9c9bb54c0",
+      "fingerprint_duplicate_single": "86c3f056b1cae336a450628542eea6b85cc05d222b8bfb9cf7effaa9c9bb54c0",
+      "legacy_empty_batch": {
+        "ci90": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "ci95": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "legacy_n_rows": 0,
+        "mean": 0.0,
+        "se": 0.0,
+        "slot": "T04",
+        "status": "legacy_empty_degenerate",
+        "variance": 0.0,
+        "width_ci95": 0.0
+      },
+      "legacy_vs_contract_width_ratio_dup": {
+        "T01": 0.6831300510639734,
+        "T02": 0.6831300510639733,
+        "T03": 0.6831300510639732,
+        "T04": 0.6831300510639732,
+        "T05": 0.6831300510639732,
+        "T06": 0.6831300510639732
+      },
+      "note": "INV-DUP 每条观测多一条精确重复，旧口径 n 翻倍、宽度约为合同的 1/sqrt(2)；合同口径去重后指纹逐位不变。空批旧口径输出 [0,0] 零宽，合同输出 no_data/null。",
+      "passed": true,
+      "title": "精确重复计数不缩小边界（指纹逐位一致）"
+    },
+    {
+      "audit_clean": {
+        "arbitrated_conflicts": 0,
+        "canonical_observations": 48,
+        "exact_duplicate_collapsed": 0,
+        "observation_ids": 48,
+        "observations_without_valid_version": 0,
+        "raw_rows": 48,
+        "superseded_excluded": 0,
+        "valid_rows": 48,
+        "void_excluded": 0
+      },
+      "audit_duplicate": {
+        "arbitrated_conflicts": 0,
+        "canonical_observations": 48,
+        "exact_duplicate_collapsed": 48,
+        "observation_ids": 48,
+        "observations_without_valid_version": 0,
+        "raw_rows": 96,
+        "superseded_excluded": 0,
+        "valid_rows": 96,
+        "void_excluded": 0
+      },
+      "check_id": "INV-02",
+      "ci_half_widths_bit_equal": true,
+      "empty_omit_ok": true,
+      "empty_omit_t04_status": "no_data",
+      "empty_void_ok": true,
+      "empty_void_t04_status": "no_data",
+      "exact_fingerprint_equal_after_duplicates": true,
+      "fingerprint_clean": "86c3f056b1cae336a450628542eea6b85cc05d222b8bfb9cf7effaa9c9bb54c0",
+      "fingerprint_duplicate_all": "86c3f056b1cae336a450628542eea6b85cc05d222b8bfb9cf7effaa9c9bb54c0",
+      "fingerprint_duplicate_single": "86c3f056b1cae336a450628542eea6b85cc05d222b8bfb9cf7effaa9c9bb54c0",
+      "legacy_empty_batch": {
+        "ci90": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "ci95": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "legacy_n_rows": 0,
+        "mean": 0.0,
+        "se": 0.0,
+        "slot": "T04",
+        "status": "legacy_empty_degenerate",
+        "variance": 0.0,
+        "width_ci95": 0.0
+      },
+      "legacy_vs_contract_width_ratio_dup": {
+        "T01": 0.6831300510639734,
+        "T02": 0.6831300510639733,
+        "T03": 0.6831300510639732,
+        "T04": 0.6831300510639732,
+        "T05": 0.6831300510639732,
+        "T06": 0.6831300510639732
+      },
+      "note": "INV-DUP 每条观测多一条精确重复，旧口径 n 翻倍、宽度约为合同的 1/sqrt(2)；合同口径去重后指纹逐位不变。空批旧口径输出 [0,0] 零宽，合同输出 no_data/null。",
+      "passed": true,
+      "title": "空批不产生有限窄区间且阻断完整范围"
+    },
+    {
+      "audit_clean": {
+        "arbitrated_conflicts": 0,
+        "canonical_observations": 48,
+        "exact_duplicate_collapsed": 0,
+        "observation_ids": 48,
+        "observations_without_valid_version": 0,
+        "raw_rows": 48,
+        "superseded_excluded": 0,
+        "valid_rows": 48,
+        "void_excluded": 0
+      },
+      "audit_duplicate": {
+        "arbitrated_conflicts": 0,
+        "canonical_observations": 48,
+        "exact_duplicate_collapsed": 48,
+        "observation_ids": 48,
+        "observations_without_valid_version": 0,
+        "raw_rows": 96,
+        "superseded_excluded": 0,
+        "valid_rows": 96,
+        "void_excluded": 0
+      },
+      "check_id": "INV-03",
+      "ci_half_widths_bit_equal": true,
+      "empty_omit_ok": true,
+      "empty_omit_t04_status": "no_data",
+      "empty_void_ok": true,
+      "empty_void_t04_status": "no_data",
+      "exact_fingerprint_equal_after_duplicates": true,
+      "fingerprint_clean": "86c3f056b1cae336a450628542eea6b85cc05d222b8bfb9cf7effaa9c9bb54c0",
+      "fingerprint_duplicate_all": "86c3f056b1cae336a450628542eea6b85cc05d222b8bfb9cf7effaa9c9bb54c0",
+      "fingerprint_duplicate_single": "86c3f056b1cae336a450628542eea6b85cc05d222b8bfb9cf7effaa9c9bb54c0",
+      "legacy_empty_batch": {
+        "ci90": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "ci95": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "legacy_n_rows": 0,
+        "mean": 0.0,
+        "se": 0.0,
+        "slot": "T04",
+        "status": "legacy_empty_degenerate",
+        "variance": 0.0,
+        "width_ci95": 0.0
+      },
+      "legacy_vs_contract_width_ratio_dup": {
+        "T01": 0.6831300510639734,
+        "T02": 0.6831300510639733,
+        "T03": 0.6831300510639732,
+        "T04": 0.6831300510639732,
+        "T05": 0.6831300510639732,
+        "T06": 0.6831300510639732
+      },
+      "note": "INV-DUP 每条观测多一条精确重复，旧口径 n 翻倍、宽度约为合同的 1/sqrt(2)；合同口径去重后指纹逐位不变。空批旧口径输出 [0,0] 零宽，合同输出 no_data/null。",
+      "passed": true,
+      "title": "旧口径伪重复/空批缺陷量化对照"
+    },
+    {
+      "all_void_status": {
+        "T01": "no_data",
+        "T02": "no_data",
+        "T03": "no_data",
+        "T04": "no_data",
+        "T05": "no_data",
+        "T06": "no_data"
+      },
+      "check_id": "EDGE-01",
+      "no_data_decision": {
+        "action_tau": 0.1,
+        "alert_level": "insufficient_data",
+        "missing_slots": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06"
+        ],
+        "recommend_update": false,
+        "relative_change": null,
+        "relative_ci95_low": null,
+        "requested_slots": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06"
+        ],
+        "scope_complete": false,
+        "threshold_margin_ci95_low": null
+      },
+      "no_data_signing_rejection": "请求 EDGE-REQ-001 范围不完整，缺失时点: ['T01', 'T02', 'T03', 'T04', 'T05', 'T06']",
+      "no_data_status": {
+        "T01": "no_data",
+        "T02": "no_data",
+        "T03": "no_data",
+        "T04": "no_data",
+        "T05": "no_data",
+        "T06": "no_data"
+      },
+      "passed": true,
+      "single_group_change_se": 1.4142135623730951,
+      "single_group_change_status": "single_group",
+      "single_group_slot_status": {
+        "T01": "single_group",
+        "T02": "single_group",
+        "T03": "single_group",
+        "T04": "single_group",
+        "T05": "single_group",
+        "T06": "single_group"
+      },
+      "single_group_t01_ci95_width": 3.919927969080108,
+      "single_group_t01_mean": 11.0,
+      "title": "只有一组：显式 single_group 与保守非退化边界"
+    },
+    {
+      "all_void_status": {
+        "T01": "no_data",
+        "T02": "no_data",
+        "T03": "no_data",
+        "T04": "no_data",
+        "T05": "no_data",
+        "T06": "no_data"
+      },
+      "check_id": "EDGE-02",
+      "no_data_decision": {
+        "action_tau": 0.1,
+        "alert_level": "insufficient_data",
+        "missing_slots": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06"
+        ],
+        "recommend_update": false,
+        "relative_change": null,
+        "relative_ci95_low": null,
+        "requested_slots": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06"
+        ],
+        "scope_complete": false,
+        "threshold_margin_ci95_low": null
+      },
+      "no_data_signing_rejection": "请求 EDGE-REQ-001 范围不完整，缺失时点: ['T01', 'T02', 'T03', 'T04', 'T05', 'T06']",
+      "no_data_status": {
+        "T01": "no_data",
+        "T02": "no_data",
+        "T03": "no_data",
+        "T04": "no_data",
+        "T05": "no_data",
+        "T06": "no_data"
+      },
+      "passed": true,
+      "single_group_change_se": 1.4142135623730951,
+      "single_group_change_status": "single_group",
+      "single_group_slot_status": {
+        "T01": "single_group",
+        "T02": "single_group",
+        "T03": "single_group",
+        "T04": "single_group",
+        "T05": "single_group",
+        "T06": "single_group"
+      },
+      "single_group_t01_ci95_width": 3.919927969080108,
+      "single_group_t01_mean": 11.0,
+      "title": "完全无数据/全作废：显式 no_data 且签发被拒"
+    },
+    {
+      "all_scope_changed": true,
+      "archive_file_sha_before_after_equal": true,
+      "check_id": "ISO-01",
+      "fingerprint_all_v1": "c8b00cb432949716f68b19292ec1190012c3baa2ab0b3b5604b7c10f9e3d7304",
+      "fingerprint_all_v2": "2aa1c658bd63735f619d92a3ad2c7a3a2b9fcaab6d6e1aaae497e36e7b9eb95f",
+      "fingerprint_excluding_is07_v1": "88216061dc2ee36118285805e0fe9fd11b17382417a8ab0bdf88f82d0ce4802f",
+      "fingerprint_excluding_is07_v2": "88216061dc2ee36118285805e0fe9fd11b17382417a8ab0bdf88f82d0ce4802f",
+      "fingerprint_only_is07_v1": "84746b6f7a5fd819cc6866739d6689bb6d7af8b6890e20a386084e53b16d77c9",
+      "fingerprint_only_is07_v2": "697956b07e79a765540d3c3f452a97834b6f32dbe2c4277396f839a0bcad885e",
+      "historical_seal_valid": true,
+      "historical_sign_id": "SIGN-be27a3455e3bfc34",
+      "is07_t03_group_mean_v1": 12.0,
+      "is07_t03_group_mean_v2": 15.0,
+      "out_of_scope_unchanged": true,
+      "passed": true,
+      "title": "新补观测只影响包含该组的报告；范围外报告与历史签发不变"
+    },
+    {
+      "archive_bytes_unchanged": true,
+      "archive_count_after_lock": 1,
+      "area": "PA-SIGN",
+      "check_id": "SIGN-01",
+      "corrected_decision": {
+        "alert_level": "watch",
+        "ci95": {
+          "half_width": 0.1523518003765403,
+          "high": 2.2713994194241596,
+          "low": 1.9666958186710788
+        },
+        "delta": 2.119047619047619,
+        "recommend_update": false,
+        "relative_change": 0.10595238095238095,
+        "relative_ci95_low": 0.09833479093355393,
+        "se_delta": 0.07773193873880943,
+        "threshold_margin_ci95_low": -0.0016652090664460717
+      },
+      "corrected_report_hash_stable_on_recompute": true,
+      "corrected_report_id": "RPT-72961eae1073232c",
+      "corrected_request_outcome": "SigningRejected: 请求 SIGN-REQ-002-CORRECTED 的结论为 watch，未越过更新阈值，不予签发更新",
+      "correction_diff": {
+        "SG004:T06": [
+          23,
+          20
+        ]
+      },
+      "date": "2026-06-15",
+      "flip_occurred": true,
+      "historical_sign": {
+        "archive_file_sha": "17ecbbb503840b174c30e4236eb882bbc05af7ccbd32e21359550930be45f457",
+        "report_result_sha256": "147fb6d32ea330dae8b6030925cef12429b626c117e3a552aeea14a5a06db01e",
+        "seal": "f7fd0c3e23b941f5dcb839e0a853ccc3a3a27c8c5699ba2a12b7c3967779a6a1",
+        "seal_valid": true,
+        "sign_id": "SIGN-f7fd0c3e23b941f5"
+      },
+      "history_viewable_after_lock": true,
+      "ledger_blocked_count": 1,
+      "ledger_issued_count": 1,
+      "locked_new_request_outcome": "SigningBlocked: 区域 PA-SIGN 在 2026-06-15 不可维护，请求 SIGN-REQ-003-AFTER-LOCK 拒绝新签发",
+      "maintainable_after": false,
+      "maintainable_before": true,
+      "near_threshold_margin_original": 0.003513991406300321,
+      "original_decision": {
+        "alert_level": "action",
+        "ci95": {
+          "half_width": 0.12019636235018395,
+          "high": 2.3106725528263747,
+          "low": 2.0702798281260066
+        },
+        "delta": 2.1904761904761907,
+        "recommend_update": true,
+        "relative_change": 0.10952380952380954,
+        "relative_ci95_low": 0.10351399140630033,
+        "se_delta": 0.06132580154445568,
+        "threshold_margin_ci95_low": 0.003513991406300321
+      },
+      "original_report_id": "RPT-5f2e5ad4f485c565",
+      "passed": true,
+      "slot_group_mean_diffs": [
+        {
+          "after": 20.0,
+          "before": 23.0,
+          "group_id": "SG004",
+          "slot": "T06"
+        }
+      ],
+      "title": "单组计数更正翻转近阈值结论并维持结果",
+      "transcript": [
+        "1. 签发方消费 SIGN-CASE-V1 完整六档范围与估计：action，95% 相对下界距阈值仅 +0.003514（相对尺度），属接近阈值的可更新结论。",
+        "2. 当日 PA-SIGN 可维护=True，SIGN-REQ-001 签发历史件 SIGN-f7fd0c3e23b941f5 并归档、上台账。",
+        "3. 仅更正 SG004/T06 一个有效群组计数 23→20（旧 v1 superseded，新 v2 valid）；重算后唯一变化的组摘要即该格，结论翻转为 watch（95% 相对下界 -0.001665），更正结果被维持为当前报告 RPT-72961eae1073232c。",
+        "4. 更正后的请求因不再满足更新阈值被拒（不产生签发）。",
+        "5. 仅将 PA-SIGN 当日状态置为不可维护（计数与估计不变，重算哈希一致）。",
+        "6. 锁后新签发请求 SIGN-REQ-003 被 SigningBlocked 拒绝并记 sign_blocked；归档仍只有 1 份历史签发，SIGN-f7fd0c3e23b941f5 随时可查看且封印有效、字节未变。"
+      ],
+      "version_chain": [
+        {
+          "count": 23,
+          "record_id": "R-SIGN-SG004-T06-P",
+          "state": "superseded",
+          "version": 1
+        },
+        {
+          "count": 20,
+          "record_id": "R-SIGN-SG004-T06-C2",
+          "state": "valid",
+          "version": 2
+        }
+      ]
+    },
+    {
+      "archive_bytes_unchanged": true,
+      "archive_count_after_lock": 1,
+      "area": "PA-SIGN",
+      "check_id": "SIGN-02",
+      "corrected_decision": {
+        "alert_level": "watch",
+        "ci95": {
+          "half_width": 0.1523518003765403,
+          "high": 2.2713994194241596,
+          "low": 1.9666958186710788
+        },
+        "delta": 2.119047619047619,
+        "recommend_update": false,
+        "relative_change": 0.10595238095238095,
+        "relative_ci95_low": 0.09833479093355393,
+        "se_delta": 0.07773193873880943,
+        "threshold_margin_ci95_low": -0.0016652090664460717
+      },
+      "corrected_report_hash_stable_on_recompute": true,
+      "corrected_report_id": "RPT-72961eae1073232c",
+      "corrected_request_outcome": "SigningRejected: 请求 SIGN-REQ-002-CORRECTED 的结论为 watch，未越过更新阈值，不予签发更新",
+      "correction_diff": {
+        "SG004:T06": [
+          23,
+          20
+        ]
+      },
+      "date": "2026-06-15",
+      "flip_occurred": true,
+      "historical_sign": {
+        "archive_file_sha": "17ecbbb503840b174c30e4236eb882bbc05af7ccbd32e21359550930be45f457",
+        "report_result_sha256": "147fb6d32ea330dae8b6030925cef12429b626c117e3a552aeea14a5a06db01e",
+        "seal": "f7fd0c3e23b941f5dcb839e0a853ccc3a3a27c8c5699ba2a12b7c3967779a6a1",
+        "seal_valid": true,
+        "sign_id": "SIGN-f7fd0c3e23b941f5"
+      },
+      "history_viewable_after_lock": true,
+      "ledger_blocked_count": 1,
+      "ledger_issued_count": 1,
+      "locked_new_request_outcome": "SigningBlocked: 区域 PA-SIGN 在 2026-06-15 不可维护，请求 SIGN-REQ-003-AFTER-LOCK 拒绝新签发",
+      "maintainable_after": false,
+      "maintainable_before": true,
+      "near_threshold_margin_original": 0.003513991406300321,
+      "original_decision": {
+        "alert_level": "action",
+        "ci95": {
+          "half_width": 0.12019636235018395,
+          "high": 2.3106725528263747,
+          "low": 2.0702798281260066
+        },
+        "delta": 2.1904761904761907,
+        "recommend_update": true,
+        "relative_change": 0.10952380952380954,
+        "relative_ci95_low": 0.10351399140630033,
+        "se_delta": 0.06132580154445568,
+        "threshold_margin_ci95_low": 0.003513991406300321
+      },
+      "original_report_id": "RPT-5f2e5ad4f485c565",
+      "passed": true,
+      "slot_group_mean_diffs": [
+        {
+          "after": 20.0,
+          "before": 23.0,
+          "group_id": "SG004",
+          "slot": "T06"
+        }
+      ],
+      "title": "区域不可维护后历史可查看、不产生新签发",
+      "transcript": [
+        "1. 签发方消费 SIGN-CASE-V1 完整六档范围与估计：action，95% 相对下界距阈值仅 +0.003514（相对尺度），属接近阈值的可更新结论。",
+        "2. 当日 PA-SIGN 可维护=True，SIGN-REQ-001 签发历史件 SIGN-f7fd0c3e23b941f5 并归档、上台账。",
+        "3. 仅更正 SG004/T06 一个有效群组计数 23→20（旧 v1 superseded，新 v2 valid）；重算后唯一变化的组摘要即该格，结论翻转为 watch（95% 相对下界 -0.001665），更正结果被维持为当前报告 RPT-72961eae1073232c。",
+        "4. 更正后的请求因不再满足更新阈值被拒（不产生签发）。",
+        "5. 仅将 PA-SIGN 当日状态置为不可维护（计数与估计不变，重算哈希一致）。",
+        "6. 锁后新签发请求 SIGN-REQ-003 被 SigningBlocked 拒绝并记 sign_blocked；归档仍只有 1 份历史签发，SIGN-f7fd0c3e23b941f5 随时可查看且封印有效、字节未变。"
+      ],
+      "version_chain": [
+        {
+          "count": 23,
+          "record_id": "R-SIGN-SG004-T06-P",
+          "state": "superseded",
+          "version": 1
+        },
+        {
+          "count": 20,
+          "record_id": "R-SIGN-SG004-T06-C2",
+          "state": "valid",
+          "version": 2
+        }
+      ]
+    }
+  ],
+  "contract_version": "ECO-ABUNDANCE-CONTRACT/1.0.0",
+  "contrast": {
+    "change_ci90_width_stable": 0.97008174538481,
+    "change_ci90_width_variable": 5.487611043735048,
+    "change_ci95_width_stable": 1.1559236954949286,
+    "change_ci95_width_variable": 6.538891868949423,
+    "change_delta_stable": 0.0,
+    "change_delta_variable": 0.0,
+    "explanation": "两资料每一档的整数计数均值都精确为 17（同均值）；STABLE 的群组水平跨时点基本固定，T01→T06 配对差仅由 ±1 抖动构成（+1×16 组、−2×8 组），配对变化标准误小；VARIABLE 保持每档同一组水平多重集，但组水平随时点置换轮转，T01→T06 配对差为 +8×12 组、−8×12 组，组内（跨时点）离散约为 STABLE 的4.9 倍，故变化的 95% 边界宽度约为 5.7 倍——区间区别完全由可核算的组内变化结构解释，而非样本量或均值差异。",
+    "passed": true,
+    "slot_means_stable": {
+      "T01": 17.0,
+      "T02": 17.0,
+      "T03": 17.0,
+      "T04": 17.0,
+      "T05": 17.0,
+      "T06": 17.0
+    },
+    "slot_means_variable": {
+      "T01": 17.0,
+      "T02": 17.0,
+      "T03": 17.0,
+      "T04": 17.0,
+      "T05": 17.0,
+      "T06": 17.0
+    },
+    "temporal_sd_ratio": 4.898979485566356,
+    "temporal_within_sd_stable": 0.894427190999916,
+    "temporal_within_sd_variable": 4.381780460041329,
+    "width_ratio_ci90_variable_over_stable": 5.656854249492381,
+    "width_ratio_ci95_variable_over_stable": 5.656854249492381
+  },
+  "edge": {
+    "all_void_status": {
+      "T01": "no_data",
+      "T02": "no_data",
+      "T03": "no_data",
+      "T04": "no_data",
+      "T05": "no_data",
+      "T06": "no_data"
+    },
+    "no_data_decision": {
+      "action_tau": 0.1,
+      "alert_level": "insufficient_data",
+      "missing_slots": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06"
+      ],
+      "recommend_update": false,
+      "relative_change": null,
+      "relative_ci95_low": null,
+      "requested_slots": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06"
+      ],
+      "scope_complete": false,
+      "threshold_margin_ci95_low": null
+    },
+    "no_data_signing_rejection": "请求 EDGE-REQ-001 范围不完整，缺失时点: ['T01', 'T02', 'T03', 'T04', 'T05', 'T06']",
+    "no_data_status": {
+      "T01": "no_data",
+      "T02": "no_data",
+      "T03": "no_data",
+      "T04": "no_data",
+      "T05": "no_data",
+      "T06": "no_data"
+    },
+    "passed": true,
+    "single_group_change_se": 1.4142135623730951,
+    "single_group_change_status": "single_group",
+    "single_group_slot_status": {
+      "T01": "single_group",
+      "T02": "single_group",
+      "T03": "single_group",
+      "T04": "single_group",
+      "T05": "single_group",
+      "T06": "single_group"
+    },
+    "single_group_t01_ci95_width": 3.919927969080108,
+    "single_group_t01_mean": 11.0
+  },
+  "invariants": {
+    "audit_clean": {
+      "arbitrated_conflicts": 0,
+      "canonical_observations": 48,
+      "exact_duplicate_collapsed": 0,
+      "observation_ids": 48,
+      "observations_without_valid_version": 0,
+      "raw_rows": 48,
+      "superseded_excluded": 0,
+      "valid_rows": 48,
+      "void_excluded": 0
+    },
+    "audit_duplicate": {
+      "arbitrated_conflicts": 0,
+      "canonical_observations": 48,
+      "exact_duplicate_collapsed": 48,
+      "observation_ids": 48,
+      "observations_without_valid_version": 0,
+      "raw_rows": 96,
+      "superseded_excluded": 0,
+      "valid_rows": 96,
+      "void_excluded": 0
+    },
+    "ci_half_widths_bit_equal": true,
+    "empty_omit_ok": true,
+    "empty_omit_t04_status": "no_data",
+    "empty_void_ok": true,
+    "empty_void_t04_status": "no_data",
+    "exact_fingerprint_equal_after_duplicates": true,
+    "fingerprint_clean": "86c3f056b1cae336a450628542eea6b85cc05d222b8bfb9cf7effaa9c9bb54c0",
+    "fingerprint_duplicate_all": "86c3f056b1cae336a450628542eea6b85cc05d222b8bfb9cf7effaa9c9bb54c0",
+    "fingerprint_duplicate_single": "86c3f056b1cae336a450628542eea6b85cc05d222b8bfb9cf7effaa9c9bb54c0",
+    "legacy_empty_batch": {
+      "ci90": {
+        "high": 0.0,
+        "low": 0.0
+      },
+      "ci95": {
+        "high": 0.0,
+        "low": 0.0
+      },
+      "legacy_n_rows": 0,
+      "mean": 0.0,
+      "se": 0.0,
+      "slot": "T04",
+      "status": "legacy_empty_degenerate",
+      "variance": 0.0,
+      "width_ci95": 0.0
+    },
+    "legacy_vs_contract_width_ratio_dup": {
+      "T01": 0.6831300510639734,
+      "T02": 0.6831300510639733,
+      "T03": 0.6831300510639732,
+      "T04": 0.6831300510639732,
+      "T05": 0.6831300510639732,
+      "T06": 0.6831300510639732
+    },
+    "note": "INV-DUP 每条观测多一条精确重复，旧口径 n 翻倍、宽度约为合同的 1/sqrt(2)；合同口径去重后指纹逐位不变。空批旧口径输出 [0,0] 零宽，合同输出 no_data/null。",
+    "passed": true
+  },
+  "isolation": {
+    "all_scope_changed": true,
+    "archive_file_sha_before_after_equal": true,
+    "fingerprint_all_v1": "c8b00cb432949716f68b19292ec1190012c3baa2ab0b3b5604b7c10f9e3d7304",
+    "fingerprint_all_v2": "2aa1c658bd63735f619d92a3ad2c7a3a2b9fcaab6d6e1aaae497e36e7b9eb95f",
+    "fingerprint_excluding_is07_v1": "88216061dc2ee36118285805e0fe9fd11b17382417a8ab0bdf88f82d0ce4802f",
+    "fingerprint_excluding_is07_v2": "88216061dc2ee36118285805e0fe9fd11b17382417a8ab0bdf88f82d0ce4802f",
+    "fingerprint_only_is07_v1": "84746b6f7a5fd819cc6866739d6689bb6d7af8b6890e20a386084e53b16d77c9",
+    "fingerprint_only_is07_v2": "697956b07e79a765540d3c3f452a97834b6f32dbe2c4277396f839a0bcad885e",
+    "historical_seal_valid": true,
+    "historical_sign_id": "SIGN-be27a3455e3bfc34",
+    "is07_t03_group_mean_v1": 12.0,
+    "is07_t03_group_mean_v2": 15.0,
+    "out_of_scope_unchanged": true,
+    "passed": true
+  },
+  "passed_count": 10,
+  "scale": {
+    "factors": [
+      {
+        "alert_base": "action",
+        "alert_scaled": "action",
+        "factor": 7,
+        "recommend_base": true,
+        "recommend_scaled": true,
+        "relative_delta_abs_err": 1.3877787807814457e-17,
+        "relative_delta_base": 0.10952380952380954,
+        "relative_delta_scaled": 0.10952380952380952,
+        "relative_margin_abs_err": 1.3877787807814457e-17,
+        "scale_invariant": true,
+        "slot_checks": [
+          {
+            "max_abs_err": 2.842170943040401e-14,
+            "slot": "T01"
+          },
+          {
+            "max_abs_err": 2.842170943040401e-14,
+            "slot": "T02"
+          },
+          {
+            "max_abs_err": 2.842170943040401e-14,
+            "slot": "T03"
+          },
+          {
+            "max_abs_err": 2.842170943040401e-14,
+            "slot": "T04"
+          },
+          {
+            "max_abs_err": 2.842170943040401e-14,
+            "slot": "T05"
+          },
+          {
+            "max_abs_err": 2.842170943040401e-14,
+            "slot": "T06"
+          }
+        ],
+        "z_delta_over_se_base": 35.71867199955459,
+        "z_delta_over_se_scaled": 35.71867199955459,
+        "z_relative_err": 0.0
+      },
+      {
+        "alert_base": "action",
+        "alert_scaled": "action",
+        "factor": 13,
+        "recommend_base": true,
+        "recommend_scaled": true,
+        "relative_delta_abs_err": 1.3877787807814457e-17,
+        "relative_delta_base": 0.10952380952380954,
+        "relative_delta_scaled": 0.10952380952380952,
+        "relative_margin_abs_err": 1.3877787807814457e-17,
+        "scale_invariant": true,
+        "slot_checks": [
+          {
+            "max_abs_err": 0.0,
+            "slot": "T01"
+          },
+          {
+            "max_abs_err": 0.0,
+            "slot": "T02"
+          },
+          {
+            "max_abs_err": 0.0,
+            "slot": "T03"
+          },
+          {
+            "max_abs_err": 0.0,
+            "slot": "T04"
+          },
+          {
+            "max_abs_err": 0.0,
+            "slot": "T05"
+          },
+          {
+            "max_abs_err": 5.684341886080802e-14,
+            "slot": "T06"
+          }
+        ],
+        "z_delta_over_se_base": 35.71867199955459,
+        "z_delta_over_se_scaled": 35.71867199955458,
+        "z_relative_err": 1.98927534531228e-16
+      }
+    ],
+    "known_factor_note": "缩放因子为合同场景固定的 7 与 13；相对尺度=缩放估计/因子。",
+    "max_relative_metric_err": 1.98927534531228e-16,
+    "max_scale_roundtrip_mean_err": 3.552713678800501e-15,
+    "passed": true
+  },
+  "signing_workflow": {
+    "archive_bytes_unchanged": true,
+    "archive_count_after_lock": 1,
+    "area": "PA-SIGN",
+    "corrected_decision": {
+      "alert_level": "watch",
+      "ci95": {
+        "half_width": 0.1523518003765403,
+        "high": 2.2713994194241596,
+        "low": 1.9666958186710788
+      },
+      "delta": 2.119047619047619,
+      "recommend_update": false,
+      "relative_change": 0.10595238095238095,
+      "relative_ci95_low": 0.09833479093355393,
+      "se_delta": 0.07773193873880943,
+      "threshold_margin_ci95_low": -0.0016652090664460717
+    },
+    "corrected_report_hash_stable_on_recompute": true,
+    "corrected_report_id": "RPT-72961eae1073232c",
+    "corrected_request_outcome": "SigningRejected: 请求 SIGN-REQ-002-CORRECTED 的结论为 watch，未越过更新阈值，不予签发更新",
+    "correction_diff": {
+      "SG004:T06": [
+        23,
+        20
+      ]
+    },
+    "date": "2026-06-15",
+    "flip_occurred": true,
+    "historical_sign": {
+      "archive_file_sha": "17ecbbb503840b174c30e4236eb882bbc05af7ccbd32e21359550930be45f457",
+      "report_result_sha256": "147fb6d32ea330dae8b6030925cef12429b626c117e3a552aeea14a5a06db01e",
+      "seal": "f7fd0c3e23b941f5dcb839e0a853ccc3a3a27c8c5699ba2a12b7c3967779a6a1",
+      "seal_valid": true,
+      "sign_id": "SIGN-f7fd0c3e23b941f5"
+    },
+    "history_viewable_after_lock": true,
+    "ledger_blocked_count": 1,
+    "ledger_issued_count": 1,
+    "locked_new_request_outcome": "SigningBlocked: 区域 PA-SIGN 在 2026-06-15 不可维护，请求 SIGN-REQ-003-AFTER-LOCK 拒绝新签发",
+    "maintainable_after": false,
+    "maintainable_before": true,
+    "near_threshold_margin_original": 0.003513991406300321,
+    "original_decision": {
+      "alert_level": "action",
+      "ci95": {
+        "half_width": 0.12019636235018395,
+        "high": 2.3106725528263747,
+        "low": 2.0702798281260066
+      },
+      "delta": 2.1904761904761907,
+      "recommend_update": true,
+      "relative_change": 0.10952380952380954,
+      "relative_ci95_low": 0.10351399140630033,
+      "se_delta": 0.06132580154445568,
+      "threshold_margin_ci95_low": 0.003513991406300321
+    },
+    "original_report_id": "RPT-5f2e5ad4f485c565",
+    "passed": true,
+    "slot_group_mean_diffs": [
+      {
+        "after": 20.0,
+        "before": 23.0,
+        "group_id": "SG004",
+        "slot": "T06"
+      }
+    ],
+    "transcript": [
+      "1. 签发方消费 SIGN-CASE-V1 完整六档范围与估计：action，95% 相对下界距阈值仅 +0.003514（相对尺度），属接近阈值的可更新结论。",
+      "2. 当日 PA-SIGN 可维护=True，SIGN-REQ-001 签发历史件 SIGN-f7fd0c3e23b941f5 并归档、上台账。",
+      "3. 仅更正 SG004/T06 一个有效群组计数 23→20（旧 v1 superseded，新 v2 valid）；重算后唯一变化的组摘要即该格，结论翻转为 watch（95% 相对下界 -0.001665），更正结果被维持为当前报告 RPT-72961eae1073232c。",
+      "4. 更正后的请求因不再满足更新阈值被拒（不产生签发）。",
+      "5. 仅将 PA-SIGN 当日状态置为不可维护（计数与估计不变，重算哈希一致）。",
+      "6. 锁后新签发请求 SIGN-REQ-003 被 SigningBlocked 拒绝并记 sign_blocked；归档仍只有 1 份历史签发，SIGN-f7fd0c3e23b941f5 随时可查看且封印有效、字节未变。"
+    ],
+    "version_chain": [
+      {
+        "count": 23,
+        "record_id": "R-SIGN-SG004-T06-P",
+        "state": "superseded",
+        "version": 1
+      },
+      {
+        "count": 20,
+        "record_id": "R-SIGN-SG004-T06-C2",
+        "state": "valid",
+        "version": 2
+      }
+    ]
+  },
+  "suite": "hand_scenarios",
+  "total_count": 10
+}

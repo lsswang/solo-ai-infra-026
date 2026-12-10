@@ -1,0 +1,1110 @@
+{
+  "contract_version": "ECO-ABUNDANCE-CONTRACT/1.0.0",
+  "files": [
+    {
+      "dataset_id": "PANEL-10000",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10000.json",
+      "sha256": "16af58823a9963af509b9e8ae9eddfff4c3a763e042f8fa2feba8b9c2746a8bd"
+    },
+    {
+      "dataset_id": "PANEL-10001",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10001.json",
+      "sha256": "8c7d8f7949902efeda6595a31e264b92c3fef0bcd7c92e4c19f8fe454452d3e0"
+    },
+    {
+      "dataset_id": "PANEL-10002",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10002.json",
+      "sha256": "96229c0ca1aa87fe71015552050648b208928b642c391d4df690dc811f1c245c"
+    },
+    {
+      "dataset_id": "PANEL-10003",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10003.json",
+      "sha256": "b0c62a030134c46317e19bc104f5e804e7a4a4994a58fb0075da48f430a4f1f0"
+    },
+    {
+      "dataset_id": "PANEL-10004",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10004.json",
+      "sha256": "2742844e5161a1210e47e628317d1eee2f9192711d00916ea71daea652ae568d"
+    },
+    {
+      "dataset_id": "PANEL-10005",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10005.json",
+      "sha256": "00a38059106bac95cb367225daf59ef39ef8a8fe22fe69c3480888bf102d60bc"
+    },
+    {
+      "dataset_id": "PANEL-10006",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10006.json",
+      "sha256": "a6e9dc74eacfd58a0a0344687d844069dd2fec9a17f54b040c60b58e27d65719"
+    },
+    {
+      "dataset_id": "PANEL-10007",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10007.json",
+      "sha256": "e5cd743589553f7418af867ab30a511ac54fc3be24b2786f9276d774d8f425d2"
+    },
+    {
+      "dataset_id": "PANEL-10008",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10008.json",
+      "sha256": "d7f87e9494fd71d1ada025c577ea58a3040bc85276634d51e1d13e4d4bceb50f"
+    },
+    {
+      "dataset_id": "PANEL-10009",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10009.json",
+      "sha256": "0e13814c4d23737379d9990f85f3828bafcd71a878befb72cd348a1607f968b0"
+    },
+    {
+      "dataset_id": "PANEL-10010",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10010.json",
+      "sha256": "abd5e3f3a6d91ca4e4b678e42567910cb598175726ef02132b4197f416dba511"
+    },
+    {
+      "dataset_id": "PANEL-10011",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10011.json",
+      "sha256": "6ee37f0a12ee00520bbaa914c97202ad968a3b74092f542c09b0b504130bbb74"
+    },
+    {
+      "dataset_id": "PANEL-10012",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10012.json",
+      "sha256": "36a5fc04df0eb31bf617bd8d1f4ca5b6191553b39e0c05d6ed475d81307fddd3"
+    },
+    {
+      "dataset_id": "PANEL-10013",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10013.json",
+      "sha256": "423b4c9160997f3d79ef057123dba69041e2f15750049f0cbcc220c2bc374dee"
+    },
+    {
+      "dataset_id": "PANEL-10014",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10014.json",
+      "sha256": "01c824ac47fb55d258039241b82f8f731f589d269cabfc24874d36a0fe14ab87"
+    },
+    {
+      "dataset_id": "PANEL-10015",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10015.json",
+      "sha256": "5033a9daa02b42dfa1fdc8499240b580a24406e1306fd115da532c50fb633a75"
+    },
+    {
+      "dataset_id": "PANEL-10016",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10016.json",
+      "sha256": "1956dba31da5ececb6e5bd68de47b5f072e9ea33ccefdf7f1a511a7e083af2e2"
+    },
+    {
+      "dataset_id": "PANEL-10017",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10017.json",
+      "sha256": "902eeea79d637f5d006143c766eb2156ec13b2e693bd700dc63b343dab2706d4"
+    },
+    {
+      "dataset_id": "PANEL-10018",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10018.json",
+      "sha256": "5b25383b0f8b9f6f3465eecbcf6381d0771c62af567fe4538329f701c3470fbe"
+    },
+    {
+      "dataset_id": "PANEL-10019",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10019.json",
+      "sha256": "b8f2edc05efa848d9381a054b1f25ee93da3d95a8792a58b42cc6276b6db8e64"
+    },
+    {
+      "dataset_id": "PANEL-10020",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10020.json",
+      "sha256": "9ee731e6b27e1c8ece741b55ccd98f2c2e1b5cc571fde1b046804f9f6fe033ce"
+    },
+    {
+      "dataset_id": "PANEL-10021",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10021.json",
+      "sha256": "d70e7ec7441e2d7322ea2608c66df3bdff779f16fa123328e0bf28e9d193f268"
+    },
+    {
+      "dataset_id": "PANEL-10022",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10022.json",
+      "sha256": "65d7b735f4af3b0cf0349ab6b2322b0c5b35b8ce7a5bd339632a4c4cd5140ea2"
+    },
+    {
+      "dataset_id": "PANEL-10023",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10023.json",
+      "sha256": "7af4b82e4089df09bda331ff96f4fd4f8ec0cab1ee7dc4a4005c778b101c1e9a"
+    },
+    {
+      "dataset_id": "PANEL-10024",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10024.json",
+      "sha256": "e5c218d663a0fc4a5973e606e46cad2b856b5edbe2fdcb770a5a572975161248"
+    },
+    {
+      "dataset_id": "PANEL-10025",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10025.json",
+      "sha256": "6161acf3bb28ac92d93af89d18eff3b0f6b76303d0dad19a9d5df99ff14d91ee"
+    },
+    {
+      "dataset_id": "PANEL-10026",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10026.json",
+      "sha256": "48f8834d2766a596804d3fff07f745c09380ddc2ef109a959f8d1d64037bce3b"
+    },
+    {
+      "dataset_id": "PANEL-10027",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10027.json",
+      "sha256": "a2789488f4ee8ea623409294aa912b6b94494c3c0787023594d4dc927498f3f3"
+    },
+    {
+      "dataset_id": "PANEL-10028",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10028.json",
+      "sha256": "8c890e02c0a8931ea050b94da03a15d5b3531154aeeb7ce4632336de47117196"
+    },
+    {
+      "dataset_id": "PANEL-10029",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10029.json",
+      "sha256": "07545227efcd1042f683f8cd142f5b2a0a4c2e97572df058726e3a709d31c884"
+    },
+    {
+      "dataset_id": "PANEL-10030",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10030.json",
+      "sha256": "caef6d09dac72efe59dcf93c68d29672de26a1fdc1b55f61b550f3a3d6e0950b"
+    },
+    {
+      "dataset_id": "PANEL-10031",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10031.json",
+      "sha256": "0446c6b6ad553477850b73daf03a847467b04711f69ae2490fcf82d290c797d9"
+    },
+    {
+      "dataset_id": "PANEL-10032",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10032.json",
+      "sha256": "ec4696c157d71ffffdf82ebf29a77f2626de84d29d8ae2b908ad27a64ba7ce7f"
+    },
+    {
+      "dataset_id": "PANEL-10033",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10033.json",
+      "sha256": "5e51e5cccb6eae26ea4eaca2cebf6e8eca5663a27d4bcd8c8667880690546d3f"
+    },
+    {
+      "dataset_id": "PANEL-10034",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10034.json",
+      "sha256": "b07de51f6a89a9f36a0e192938d6f596eba4b29eff3777f4edb0481bca932a67"
+    },
+    {
+      "dataset_id": "PANEL-10035",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10035.json",
+      "sha256": "ea18f356c6790004a1b2d03fd6181644e3d3285539690d35ce52e0076c9c8516"
+    },
+    {
+      "dataset_id": "PANEL-10036",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10036.json",
+      "sha256": "bedadc126789421c5fc8f7be5f77cac2e64690f162d8077414ac78160bb5ead6"
+    },
+    {
+      "dataset_id": "PANEL-10037",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10037.json",
+      "sha256": "7540bccaa4c741c8ef7d0e838e7a3f3a60f187febe26c3a2b639ee4ae2c62323"
+    },
+    {
+      "dataset_id": "PANEL-10038",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10038.json",
+      "sha256": "a0d12e532d23726ee187ccc7f9c0fd40ef96dcd129aec8fdd88d8e2e4a6dd97f"
+    },
+    {
+      "dataset_id": "PANEL-10039",
+      "kind": "panel",
+      "path": "data/samples/panels/PANEL-10039.json",
+      "sha256": "fa26d2f2bda80940388434920657451c7486b8a5717a3eb4970550192894a652"
+    },
+    {
+      "dataset_id": "CONTRAST-STABLE",
+      "kind": "scenario",
+      "path": "data/samples/scenarios/CONTRAST-STABLE.json",
+      "sha256": "54b336d9ba40989b1b2f0cbc0b60a3c9c2d51577cc4ffb3471ca35d00d9931a9"
+    },
+    {
+      "dataset_id": "CONTRAST-VARIABLE",
+      "kind": "scenario",
+      "path": "data/samples/scenarios/CONTRAST-VARIABLE.json",
+      "sha256": "a23c80b98bd7673d8b95c51b3446b3fb373e1da71ffb1b90112fd712abefda83"
+    },
+    {
+      "dataset_id": "SIGN-CASE-V1",
+      "kind": "scenario",
+      "path": "data/samples/scenarios/SIGN-CASE-V1.json",
+      "sha256": "3c17aa3cd7077729e73789a59e6a174f228d5c62c31316eaa1d3b269c45f69ca"
+    },
+    {
+      "dataset_id": "SIGN-CASE-V2-CORRECTED",
+      "kind": "scenario",
+      "path": "data/samples/scenarios/SIGN-CASE-V2-CORRECTED.json",
+      "sha256": "2824fbf78b60d27805c8ba4493fc32b318debc7db4e05b0e73da9d62d10b9f28"
+    },
+    {
+      "dataset_id": "SIGN-CASE-V1-SCALE-K7",
+      "kind": "scenario",
+      "path": "data/samples/scenarios/SIGN-CASE-V1-SCALE-K7.json",
+      "sha256": "cb96ef9823389b1aae5fb88e40358e320f37169a8e9928549b839447ca37522a"
+    },
+    {
+      "dataset_id": "INV-CLEAN",
+      "kind": "scenario",
+      "path": "data/samples/scenarios/INV-CLEAN.json",
+      "sha256": "3a7d5eb6bf6ecd0d0e271560c52b4f9e6d8ae76087a732004622163f516e08fc"
+    },
+    {
+      "dataset_id": "INV-DUP",
+      "kind": "scenario",
+      "path": "data/samples/scenarios/INV-DUP.json",
+      "sha256": "b498de0ad89821fb558f434fc14be1bb20deb9f315cb420cbc2be0e114e3b6bd"
+    },
+    {
+      "dataset_id": "INV-EMPTY-OMIT",
+      "kind": "scenario",
+      "path": "data/samples/scenarios/INV-EMPTY-OMIT.json",
+      "sha256": "c6076f1851aa373f6464abfaf913b7f0c63b199fe05d5f0edc9b34a0ffd3ecac"
+    },
+    {
+      "dataset_id": "INV-EMPTY-VOID",
+      "kind": "scenario",
+      "path": "data/samples/scenarios/INV-EMPTY-VOID.json",
+      "sha256": "14d0d40ea22685bb113f259fa941bcd2317111089d39f483241589ed4e8f84e8"
+    },
+    {
+      "dataset_id": "EDGE-SINGLE-GROUP",
+      "kind": "scenario",
+      "path": "data/samples/scenarios/EDGE-SINGLE-GROUP.json",
+      "sha256": "7bbafc13116aa259f9d86d018140269efd5dc75ece2ccbc08170bf7ccd3f4f1f"
+    },
+    {
+      "dataset_id": "EDGE-NO-DATA",
+      "kind": "scenario",
+      "path": "data/samples/scenarios/EDGE-NO-DATA.json",
+      "sha256": "46832f6d8777616465c251d082a9a2095d172b47ac33bd8345c4a41dc1465b5e"
+    },
+    {
+      "dataset_id": "EDGE-ALL-VOID",
+      "kind": "scenario",
+      "path": "data/samples/scenarios/EDGE-ALL-VOID.json",
+      "sha256": "3a8630fffaf6516a16aa4348548e0946aeefb211fe62f2c4be2653690879861a"
+    },
+    {
+      "dataset_id": "ISO-V1",
+      "kind": "scenario",
+      "path": "data/samples/scenarios/ISO-V1.json",
+      "sha256": "bd39b93a46ba4de88e03fe345a49cc0f806ae511cbc30f5ccf1ca54dcc6546b6"
+    },
+    {
+      "dataset_id": "ISO-V2-NEW-OBS",
+      "kind": "scenario",
+      "path": "data/samples/scenarios/ISO-V2-NEW-OBS.json",
+      "sha256": "dc49ad79e428d243c6986e1a119e1b71883e061aa4c0fe1b45fe9251b16f3201"
+    }
+  ],
+  "groups_per_panel": 120,
+  "panel_seeds": [
+    {
+      "anomaly_groups": [
+        "G050",
+        "G080"
+      ],
+      "canonical_observations": 1258,
+      "dataset_id": "PANEL-10000",
+      "exact_duplicate_collapsed": 381,
+      "file_sha256": "16af58823a9963af509b9e8ae9eddfff4c3a763e042f8fa2feba8b9c2746a8bd",
+      "groups": 120,
+      "raw_rows": 1757,
+      "seed": 10000,
+      "slots": 6,
+      "superseded_excluded": 81,
+      "void_excluded": 37
+    },
+    {
+      "anomaly_groups": [
+        "G004",
+        "G019",
+        "G025",
+        "G054",
+        "G066"
+      ],
+      "canonical_observations": 1212,
+      "dataset_id": "PANEL-10001",
+      "exact_duplicate_collapsed": 377,
+      "file_sha256": "8c7d8f7949902efeda6595a31e264b92c3fef0bcd7c92e4c19f8fe454452d3e0",
+      "groups": 120,
+      "raw_rows": 1691,
+      "seed": 10001,
+      "slots": 6,
+      "superseded_excluded": 71,
+      "void_excluded": 31
+    },
+    {
+      "anomaly_groups": [
+        "G018",
+        "G020",
+        "G065",
+        "G078"
+      ],
+      "canonical_observations": 1248,
+      "dataset_id": "PANEL-10002",
+      "exact_duplicate_collapsed": 359,
+      "file_sha256": "96229c0ca1aa87fe71015552050648b208928b642c391d4df690dc811f1c245c",
+      "groups": 120,
+      "raw_rows": 1702,
+      "seed": 10002,
+      "slots": 6,
+      "superseded_excluded": 69,
+      "void_excluded": 26
+    },
+    {
+      "anomaly_groups": [
+        "G001",
+        "G007",
+        "G065"
+      ],
+      "canonical_observations": 1219,
+      "dataset_id": "PANEL-10003",
+      "exact_duplicate_collapsed": 394,
+      "file_sha256": "b0c62a030134c46317e19bc104f5e804e7a4a4994a58fb0075da48f430a4f1f0",
+      "groups": 120,
+      "raw_rows": 1722,
+      "seed": 10003,
+      "slots": 6,
+      "superseded_excluded": 72,
+      "void_excluded": 37
+    },
+    {
+      "anomaly_groups": [
+        "G003",
+        "G098",
+        "G104"
+      ],
+      "canonical_observations": 1237,
+      "dataset_id": "PANEL-10004",
+      "exact_duplicate_collapsed": 371,
+      "file_sha256": "2742844e5161a1210e47e628317d1eee2f9192711d00916ea71daea652ae568d",
+      "groups": 120,
+      "raw_rows": 1711,
+      "seed": 10004,
+      "slots": 6,
+      "superseded_excluded": 69,
+      "void_excluded": 34
+    },
+    {
+      "anomaly_groups": [
+        "G048",
+        "G053",
+        "G057",
+        "G096",
+        "G103",
+        "G117"
+      ],
+      "canonical_observations": 1246,
+      "dataset_id": "PANEL-10005",
+      "exact_duplicate_collapsed": 383,
+      "file_sha256": "00a38059106bac95cb367225daf59ef39ef8a8fe22fe69c3480888bf102d60bc",
+      "groups": 120,
+      "raw_rows": 1717,
+      "seed": 10005,
+      "slots": 6,
+      "superseded_excluded": 61,
+      "void_excluded": 27
+    },
+    {
+      "anomaly_groups": [
+        "G003",
+        "G089",
+        "G114"
+      ],
+      "canonical_observations": 1216,
+      "dataset_id": "PANEL-10006",
+      "exact_duplicate_collapsed": 358,
+      "file_sha256": "a6e9dc74eacfd58a0a0344687d844069dd2fec9a17f54b040c60b58e27d65719",
+      "groups": 120,
+      "raw_rows": 1695,
+      "seed": 10006,
+      "slots": 6,
+      "superseded_excluded": 86,
+      "void_excluded": 35
+    },
+    {
+      "anomaly_groups": [
+        "G027",
+        "G057"
+      ],
+      "canonical_observations": 1219,
+      "dataset_id": "PANEL-10007",
+      "exact_duplicate_collapsed": 365,
+      "file_sha256": "e5cd743589553f7418af867ab30a511ac54fc3be24b2786f9276d774d8f425d2",
+      "groups": 120,
+      "raw_rows": 1702,
+      "seed": 10007,
+      "slots": 6,
+      "superseded_excluded": 76,
+      "void_excluded": 42
+    },
+    {
+      "anomaly_groups": [
+        "G071",
+        "G085",
+        "G092"
+      ],
+      "canonical_observations": 1223,
+      "dataset_id": "PANEL-10008",
+      "exact_duplicate_collapsed": 422,
+      "file_sha256": "d7f87e9494fd71d1ada025c577ea58a3040bc85276634d51e1d13e4d4bceb50f",
+      "groups": 120,
+      "raw_rows": 1757,
+      "seed": 10008,
+      "slots": 6,
+      "superseded_excluded": 79,
+      "void_excluded": 33
+    },
+    {
+      "anomaly_groups": [
+        "G068",
+        "G080",
+        "G096"
+      ],
+      "canonical_observations": 1224,
+      "dataset_id": "PANEL-10009",
+      "exact_duplicate_collapsed": 368,
+      "file_sha256": "0e13814c4d23737379d9990f85f3828bafcd71a878befb72cd348a1607f968b0",
+      "groups": 120,
+      "raw_rows": 1696,
+      "seed": 10009,
+      "slots": 6,
+      "superseded_excluded": 68,
+      "void_excluded": 36
+    },
+    {
+      "anomaly_groups": [
+        "G014",
+        "G046",
+        "G090"
+      ],
+      "canonical_observations": 1241,
+      "dataset_id": "PANEL-10010",
+      "exact_duplicate_collapsed": 336,
+      "file_sha256": "abd5e3f3a6d91ca4e4b678e42567910cb598175726ef02132b4197f416dba511",
+      "groups": 120,
+      "raw_rows": 1690,
+      "seed": 10010,
+      "slots": 6,
+      "superseded_excluded": 73,
+      "void_excluded": 40
+    },
+    {
+      "anomaly_groups": [
+        "G041",
+        "G085",
+        "G108",
+        "G120"
+      ],
+      "canonical_observations": 1222,
+      "dataset_id": "PANEL-10011",
+      "exact_duplicate_collapsed": 380,
+      "file_sha256": "6ee37f0a12ee00520bbaa914c97202ad968a3b74092f542c09b0b504130bbb74",
+      "groups": 120,
+      "raw_rows": 1703,
+      "seed": 10011,
+      "slots": 6,
+      "superseded_excluded": 70,
+      "void_excluded": 31
+    },
+    {
+      "anomaly_groups": [
+        "G021",
+        "G061",
+        "G085"
+      ],
+      "canonical_observations": 1239,
+      "dataset_id": "PANEL-10012",
+      "exact_duplicate_collapsed": 366,
+      "file_sha256": "36a5fc04df0eb31bf617bd8d1f4ca5b6191553b39e0c05d6ed475d81307fddd3",
+      "groups": 120,
+      "raw_rows": 1740,
+      "seed": 10012,
+      "slots": 6,
+      "superseded_excluded": 93,
+      "void_excluded": 42
+    },
+    {
+      "anomaly_groups": [
+        "G024",
+        "G033",
+        "G046",
+        "G071",
+        "G077"
+      ],
+      "canonical_observations": 1264,
+      "dataset_id": "PANEL-10013",
+      "exact_duplicate_collapsed": 373,
+      "file_sha256": "423b4c9160997f3d79ef057123dba69041e2f15750049f0cbcc220c2bc374dee",
+      "groups": 120,
+      "raw_rows": 1767,
+      "seed": 10013,
+      "slots": 6,
+      "superseded_excluded": 87,
+      "void_excluded": 43
+    },
+    {
+      "anomaly_groups": [
+        "G028",
+        "G029",
+        "G089",
+        "G098",
+        "G110"
+      ],
+      "canonical_observations": 1241,
+      "dataset_id": "PANEL-10014",
+      "exact_duplicate_collapsed": 361,
+      "file_sha256": "01c824ac47fb55d258039241b82f8f731f589d269cabfc24874d36a0fe14ab87",
+      "groups": 120,
+      "raw_rows": 1737,
+      "seed": 10014,
+      "slots": 6,
+      "superseded_excluded": 80,
+      "void_excluded": 55
+    },
+    {
+      "anomaly_groups": [
+        "G080",
+        "G100"
+      ],
+      "canonical_observations": 1194,
+      "dataset_id": "PANEL-10015",
+      "exact_duplicate_collapsed": 365,
+      "file_sha256": "5033a9daa02b42dfa1fdc8499240b580a24406e1306fd115da532c50fb633a75",
+      "groups": 120,
+      "raw_rows": 1654,
+      "seed": 10015,
+      "slots": 6,
+      "superseded_excluded": 61,
+      "void_excluded": 34
+    },
+    {
+      "anomaly_groups": [
+        "G041",
+        "G046",
+        "G102"
+      ],
+      "canonical_observations": 1257,
+      "dataset_id": "PANEL-10016",
+      "exact_duplicate_collapsed": 377,
+      "file_sha256": "1956dba31da5ececb6e5bd68de47b5f072e9ea33ccefdf7f1a511a7e083af2e2",
+      "groups": 120,
+      "raw_rows": 1753,
+      "seed": 10016,
+      "slots": 6,
+      "superseded_excluded": 81,
+      "void_excluded": 38
+    },
+    {
+      "anomaly_groups": [
+        "G031",
+        "G039",
+        "G111"
+      ],
+      "canonical_observations": 1241,
+      "dataset_id": "PANEL-10017",
+      "exact_duplicate_collapsed": 367,
+      "file_sha256": "902eeea79d637f5d006143c766eb2156ec13b2e693bd700dc63b343dab2706d4",
+      "groups": 120,
+      "raw_rows": 1703,
+      "seed": 10017,
+      "slots": 6,
+      "superseded_excluded": 63,
+      "void_excluded": 32
+    },
+    {
+      "anomaly_groups": [
+        "G031",
+        "G036",
+        "G038",
+        "G067",
+        "G102"
+      ],
+      "canonical_observations": 1193,
+      "dataset_id": "PANEL-10018",
+      "exact_duplicate_collapsed": 357,
+      "file_sha256": "5b25383b0f8b9f6f3465eecbcf6381d0771c62af567fe4538329f701c3470fbe",
+      "groups": 120,
+      "raw_rows": 1685,
+      "seed": 10018,
+      "slots": 6,
+      "superseded_excluded": 95,
+      "void_excluded": 40
+    },
+    {
+      "anomaly_groups": [
+        "G005",
+        "G087",
+        "G089",
+        "G096",
+        "G107"
+      ],
+      "canonical_observations": 1244,
+      "dataset_id": "PANEL-10019",
+      "exact_duplicate_collapsed": 375,
+      "file_sha256": "b8f2edc05efa848d9381a054b1f25ee93da3d95a8792a58b42cc6276b6db8e64",
+      "groups": 120,
+      "raw_rows": 1732,
+      "seed": 10019,
+      "slots": 6,
+      "superseded_excluded": 73,
+      "void_excluded": 40
+    },
+    {
+      "anomaly_groups": [
+        "G025",
+        "G038",
+        "G100",
+        "G111"
+      ],
+      "canonical_observations": 1224,
+      "dataset_id": "PANEL-10020",
+      "exact_duplicate_collapsed": 345,
+      "file_sha256": "9ee731e6b27e1c8ece741b55ccd98f2c2e1b5cc571fde1b046804f9f6fe033ce",
+      "groups": 120,
+      "raw_rows": 1679,
+      "seed": 10020,
+      "slots": 6,
+      "superseded_excluded": 75,
+      "void_excluded": 35
+    },
+    {
+      "anomaly_groups": [
+        "G054",
+        "G060",
+        "G066",
+        "G111",
+        "G116"
+      ],
+      "canonical_observations": 1210,
+      "dataset_id": "PANEL-10021",
+      "exact_duplicate_collapsed": 373,
+      "file_sha256": "d70e7ec7441e2d7322ea2608c66df3bdff779f16fa123328e0bf28e9d193f268",
+      "groups": 120,
+      "raw_rows": 1684,
+      "seed": 10021,
+      "slots": 6,
+      "superseded_excluded": 69,
+      "void_excluded": 32
+    },
+    {
+      "anomaly_groups": [
+        "G003",
+        "G009",
+        "G017",
+        "G019",
+        "G077",
+        "G107"
+      ],
+      "canonical_observations": 1224,
+      "dataset_id": "PANEL-10022",
+      "exact_duplicate_collapsed": 333,
+      "file_sha256": "65d7b735f4af3b0cf0349ab6b2322b0c5b35b8ce7a5bd339632a4c4cd5140ea2",
+      "groups": 120,
+      "raw_rows": 1657,
+      "seed": 10022,
+      "slots": 6,
+      "superseded_excluded": 61,
+      "void_excluded": 39
+    },
+    {
+      "anomaly_groups": [
+        "G027",
+        "G034",
+        "G050",
+        "G069",
+        "G082",
+        "G086",
+        "G098"
+      ],
+      "canonical_observations": 1223,
+      "dataset_id": "PANEL-10023",
+      "exact_duplicate_collapsed": 390,
+      "file_sha256": "7af4b82e4089df09bda331ff96f4fd4f8ec0cab1ee7dc4a4005c778b101c1e9a",
+      "groups": 120,
+      "raw_rows": 1716,
+      "seed": 10023,
+      "slots": 6,
+      "superseded_excluded": 72,
+      "void_excluded": 31
+    },
+    {
+      "anomaly_groups": [
+        "G033",
+        "G046",
+        "G048",
+        "G060",
+        "G081",
+        "G106"
+      ],
+      "canonical_observations": 1253,
+      "dataset_id": "PANEL-10024",
+      "exact_duplicate_collapsed": 356,
+      "file_sha256": "e5c218d663a0fc4a5973e606e46cad2b856b5edbe2fdcb770a5a572975161248",
+      "groups": 120,
+      "raw_rows": 1729,
+      "seed": 10024,
+      "slots": 6,
+      "superseded_excluded": 78,
+      "void_excluded": 42
+    },
+    {
+      "anomaly_groups": [
+        "G048"
+      ],
+      "canonical_observations": 1172,
+      "dataset_id": "PANEL-10025",
+      "exact_duplicate_collapsed": 337,
+      "file_sha256": "6161acf3bb28ac92d93af89d18eff3b0f6b76303d0dad19a9d5df99ff14d91ee",
+      "groups": 120,
+      "raw_rows": 1620,
+      "seed": 10025,
+      "slots": 6,
+      "superseded_excluded": 85,
+      "void_excluded": 26
+    },
+    {
+      "anomaly_groups": [
+        "G018",
+        "G040",
+        "G073"
+      ],
+      "canonical_observations": 1235,
+      "dataset_id": "PANEL-10026",
+      "exact_duplicate_collapsed": 400,
+      "file_sha256": "48f8834d2766a596804d3fff07f745c09380ddc2ef109a959f8d1d64037bce3b",
+      "groups": 120,
+      "raw_rows": 1747,
+      "seed": 10026,
+      "slots": 6,
+      "superseded_excluded": 79,
+      "void_excluded": 33
+    },
+    {
+      "anomaly_groups": [
+        "G036",
+        "G042",
+        "G060",
+        "G078"
+      ],
+      "canonical_observations": 1188,
+      "dataset_id": "PANEL-10027",
+      "exact_duplicate_collapsed": 322,
+      "file_sha256": "a2789488f4ee8ea623409294aa912b6b94494c3c0787023594d4dc927498f3f3",
+      "groups": 120,
+      "raw_rows": 1615,
+      "seed": 10027,
+      "slots": 6,
+      "superseded_excluded": 74,
+      "void_excluded": 31
+    },
+    {
+      "anomaly_groups": [
+        "G082",
+        "G090",
+        "G092",
+        "G099",
+        "G119"
+      ],
+      "canonical_observations": 1228,
+      "dataset_id": "PANEL-10028",
+      "exact_duplicate_collapsed": 365,
+      "file_sha256": "8c890e02c0a8931ea050b94da03a15d5b3531154aeeb7ce4632336de47117196",
+      "groups": 120,
+      "raw_rows": 1720,
+      "seed": 10028,
+      "slots": 6,
+      "superseded_excluded": 74,
+      "void_excluded": 53
+    },
+    {
+      "anomaly_groups": [
+        "G013",
+        "G030",
+        "G044",
+        "G104"
+      ],
+      "canonical_observations": 1213,
+      "dataset_id": "PANEL-10029",
+      "exact_duplicate_collapsed": 374,
+      "file_sha256": "07545227efcd1042f683f8cd142f5b2a0a4c2e97572df058726e3a709d31c884",
+      "groups": 120,
+      "raw_rows": 1710,
+      "seed": 10029,
+      "slots": 6,
+      "superseded_excluded": 78,
+      "void_excluded": 45
+    },
+    {
+      "anomaly_groups": [
+        "G003",
+        "G076",
+        "G080",
+        "G102",
+        "G103"
+      ],
+      "canonical_observations": 1175,
+      "dataset_id": "PANEL-10030",
+      "exact_duplicate_collapsed": 368,
+      "file_sha256": "caef6d09dac72efe59dcf93c68d29672de26a1fdc1b55f61b550f3a3d6e0950b",
+      "groups": 120,
+      "raw_rows": 1659,
+      "seed": 10030,
+      "slots": 6,
+      "superseded_excluded": 76,
+      "void_excluded": 40
+    },
+    {
+      "anomaly_groups": [
+        "G009",
+        "G011",
+        "G062",
+        "G081",
+        "G111",
+        "G112",
+        "G117"
+      ],
+      "canonical_observations": 1212,
+      "dataset_id": "PANEL-10031",
+      "exact_duplicate_collapsed": 396,
+      "file_sha256": "0446c6b6ad553477850b73daf03a847467b04711f69ae2490fcf82d290c797d9",
+      "groups": 120,
+      "raw_rows": 1709,
+      "seed": 10031,
+      "slots": 6,
+      "superseded_excluded": 62,
+      "void_excluded": 39
+    },
+    {
+      "anomaly_groups": [
+        "G039",
+        "G078",
+        "G088",
+        "G104"
+      ],
+      "canonical_observations": 1213,
+      "dataset_id": "PANEL-10032",
+      "exact_duplicate_collapsed": 333,
+      "file_sha256": "ec4696c157d71ffffdf82ebf29a77f2626de84d29d8ae2b908ad27a64ba7ce7f",
+      "groups": 120,
+      "raw_rows": 1665,
+      "seed": 10032,
+      "slots": 6,
+      "superseded_excluded": 79,
+      "void_excluded": 40
+    },
+    {
+      "anomaly_groups": [
+        "G032",
+        "G049",
+        "G054",
+        "G070",
+        "G078",
+        "G109"
+      ],
+      "canonical_observations": 1222,
+      "dataset_id": "PANEL-10033",
+      "exact_duplicate_collapsed": 382,
+      "file_sha256": "5e51e5cccb6eae26ea4eaca2cebf6e8eca5663a27d4bcd8c8667880690546d3f",
+      "groups": 120,
+      "raw_rows": 1716,
+      "seed": 10033,
+      "slots": 6,
+      "superseded_excluded": 68,
+      "void_excluded": 44
+    },
+    {
+      "anomaly_groups": [
+        "G039",
+        "G085"
+      ],
+      "canonical_observations": 1227,
+      "dataset_id": "PANEL-10034",
+      "exact_duplicate_collapsed": 366,
+      "file_sha256": "b07de51f6a89a9f36a0e192938d6f596eba4b29eff3777f4edb0481bca932a67",
+      "groups": 120,
+      "raw_rows": 1706,
+      "seed": 10034,
+      "slots": 6,
+      "superseded_excluded": 68,
+      "void_excluded": 45
+    },
+    {
+      "anomaly_groups": [
+        "G003",
+        "G047",
+        "G072"
+      ],
+      "canonical_observations": 1208,
+      "dataset_id": "PANEL-10035",
+      "exact_duplicate_collapsed": 372,
+      "file_sha256": "ea18f356c6790004a1b2d03fd6181644e3d3285539690d35ce52e0076c9c8516",
+      "groups": 120,
+      "raw_rows": 1680,
+      "seed": 10035,
+      "slots": 6,
+      "superseded_excluded": 70,
+      "void_excluded": 30
+    },
+    {
+      "anomaly_groups": [
+        "G018",
+        "G031",
+        "G073",
+        "G076",
+        "G085",
+        "G100",
+        "G105",
+        "G106"
+      ],
+      "canonical_observations": 1235,
+      "dataset_id": "PANEL-10036",
+      "exact_duplicate_collapsed": 374,
+      "file_sha256": "bedadc126789421c5fc8f7be5f77cac2e64690f162d8077414ac78160bb5ead6",
+      "groups": 120,
+      "raw_rows": 1729,
+      "seed": 10036,
+      "slots": 6,
+      "superseded_excluded": 80,
+      "void_excluded": 40
+    },
+    {
+      "anomaly_groups": [
+        "G028",
+        "G038",
+        "G054",
+        "G073",
+        "G110"
+      ],
+      "canonical_observations": 1182,
+      "dataset_id": "PANEL-10037",
+      "exact_duplicate_collapsed": 336,
+      "file_sha256": "7540bccaa4c741c8ef7d0e838e7a3f3a60f187febe26c3a2b639ee4ae2c62323",
+      "groups": 120,
+      "raw_rows": 1626,
+      "seed": 10037,
+      "slots": 6,
+      "superseded_excluded": 69,
+      "void_excluded": 39
+    },
+    {
+      "anomaly_groups": [
+        "G002",
+        "G077",
+        "G098"
+      ],
+      "canonical_observations": 1192,
+      "dataset_id": "PANEL-10038",
+      "exact_duplicate_collapsed": 346,
+      "file_sha256": "a0d12e532d23726ee187ccc7f9c0fd40ef96dcd129aec8fdd88d8e2e4a6dd97f",
+      "groups": 120,
+      "raw_rows": 1636,
+      "seed": 10038,
+      "slots": 6,
+      "superseded_excluded": 60,
+      "void_excluded": 38
+    },
+    {
+      "anomaly_groups": [
+        "G006",
+        "G020",
+        "G062",
+        "G079",
+        "G084"
+      ],
+      "canonical_observations": 1216,
+      "dataset_id": "PANEL-10039",
+      "exact_duplicate_collapsed": 350,
+      "file_sha256": "fa26d2f2bda80940388434920657451c7486b8a5717a3eb4970550192894a652",
+      "groups": 120,
+      "raw_rows": 1673,
+      "seed": 10039,
+      "slots": 6,
+      "superseded_excluded": 70,
+      "void_excluded": 37
+    }
+  ],
+  "replay": "python3 scripts/generate_fixed_samples.py  # 同种子+同代码 → 同文件哈希",
+  "seed_count": 40,
+  "seed_set": [
+    10000,
+    10001,
+    10002,
+    10003,
+    10004,
+    10005,
+    10006,
+    10007,
+    10008,
+    10009,
+    10010,
+    10011,
+    10012,
+    10013,
+    10014,
+    10015,
+    10016,
+    10017,
+    10018,
+    10019,
+    10020,
+    10021,
+    10022,
+    10023,
+    10024,
+    10025,
+    10026,
+    10027,
+    10028,
+    10029,
+    10030,
+    10031,
+    10032,
+    10033,
+    10034,
+    10035,
+    10036,
+    10037,
+    10038,
+    10039
+  ],
+  "slots": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06"
+  ],
+  "total_panel_raw_rows": 67990
+}

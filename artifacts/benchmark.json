@@ -1,0 +1,60 @@
+{
+  "best_outer_wall_seconds": 3.1376543429942103,
+  "device": {
+    "cpu_count": 8,
+    "platform": "linux",
+    "python": "3.11.2"
+  },
+  "limits": {
+    "rss_growth_kb_max": 65536,
+    "rss_growth_mib_max": 64,
+    "wall_seconds_max": 22.0
+  },
+  "max_rss_growth_kb": 37712,
+  "max_rss_growth_mib": 36.828125,
+  "passed": true,
+  "runs": [
+    {
+      "inner_limit_check": {
+        "rss_growth_within_64MiB": true,
+        "wall_within_22s": true
+      },
+      "inner_wall_seconds": 3.151786941001774,
+      "outer_wall_seconds": 3.1801087919884594,
+      "output_tail": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.063s\n\nOK\ngenerated 40 panels (67990 raw rows) + 14 scenario datasets -> data/samples\nreference recomputed 54 datasets -> artifacts/reference_results.json\n\n===== ROUND SUMMARY =====\nwall=3.15s (limit 22s -> True)\nrss baseline=17184 KiB peak=37832 KiB growth=20648 KiB (limit 65536 -> True); ru_maxrss=37380 KiB\nverification passed=True (scenarios=True, ref max abs err=7.11e-14, coverage ci90=0.883 ci95=0.946)\nunit tests: run=22 failures=0 errors=0 ok=True\nROUND PASS",
+      "returncode": 0,
+      "rss_baseline_kb": 396,
+      "rss_growth_kb": 37644,
+      "rss_peak_kb_sampled": 38040,
+      "verification_passed": true
+    },
+    {
+      "inner_limit_check": {
+        "rss_growth_within_64MiB": true,
+        "wall_within_22s": true
+      },
+      "inner_wall_seconds": 3.1069017109984998,
+      "outer_wall_seconds": 3.1376543429942103,
+      "output_tail": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.060s\n\nOK\ngenerated 40 panels (67990 raw rows) + 14 scenario datasets -> data/samples\nreference recomputed 54 datasets -> artifacts/reference_results.json\n\n===== ROUND SUMMARY =====\nwall=3.11s (limit 22s -> True)\nrss baseline=17192 KiB peak=37840 KiB growth=20648 KiB (limit 65536 -> True); ru_maxrss=37796 KiB\nverification passed=True (scenarios=True, ref max abs err=7.11e-14, coverage ci90=0.883 ci95=0.946)\nunit tests: run=22 failures=0 errors=0 ok=True\nROUND PASS",
+      "returncode": 0,
+      "rss_baseline_kb": 308,
+      "rss_growth_kb": 37712,
+      "rss_peak_kb_sampled": 38020,
+      "verification_passed": true
+    },
+    {
+      "inner_limit_check": {
+        "rss_growth_within_64MiB": true,
+        "wall_within_22s": true
+      },
+      "inner_wall_seconds": 3.12901353900088,
+      "outer_wall_seconds": 3.1592842449899763,
+      "output_tail": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.060s\n\nOK\ngenerated 40 panels (67990 raw rows) + 14 scenario datasets -> data/samples\nreference recomputed 54 datasets -> artifacts/reference_results.json\n\n===== ROUND SUMMARY =====\nwall=3.13s (limit 22s -> True)\nrss baseline=17204 KiB peak=38832 KiB growth=21628 KiB (limit 65536 -> True); ru_maxrss=38540 KiB\nverification passed=True (scenarios=True, ref max abs err=7.11e-14, coverage ci90=0.883 ci95=0.946)\nunit tests: run=22 failures=0 errors=0 ok=True\nROUND PASS",
+      "returncode": 0,
+      "rss_baseline_kb": 6024,
+      "rss_growth_kb": 32672,
+      "rss_peak_kb_sampled": 38696,
+      "verification_passed": true
+    }
+  ]
+}

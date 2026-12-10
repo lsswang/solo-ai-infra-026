@@ -1,0 +1,287 @@
+{
+  "area_id": "PA-EDGE",
+  "audit": {
+    "arbitrated_conflicts": 0,
+    "canonical_observations": 18,
+    "exact_duplicate_collapsed": 0,
+    "observation_ids": 18,
+    "observations_without_valid_version": 0,
+    "raw_rows": 18,
+    "superseded_excluded": 0,
+    "valid_rows": 18,
+    "void_excluded": 0
+  },
+  "change": {
+    "baseline_mean_paired": 11.0,
+    "baseline_slot": "T01",
+    "bounds": {
+      "ci90": {
+        "half_width": 2.3261743073533476,
+        "high": 10.326174307353348,
+        "low": 5.673825692646652
+      },
+      "ci95": {
+        "half_width": 2.771807648699356,
+        "high": 10.771807648699356,
+        "low": 5.228192351300644
+      }
+    },
+    "delta": 8.0,
+    "delta_variance": null,
+    "paired_deltas": {
+      "SOLO-1": 8.0
+    },
+    "paired_group_count": 1,
+    "relative_bounds": {
+      "ci90": {
+        "half_width": 0.21147039157757705,
+        "high": 0.9387431188503044,
+        "low": 0.5158023356951502
+      },
+      "ci95": {
+        "half_width": 0.2519825135181233,
+        "high": 0.9792552407908506,
+        "low": 0.47529021375460395
+      }
+    },
+    "relative_delta": 0.7272727272727273,
+    "se_basis": "conservative_single_group_diff_floor",
+    "se_delta": 1.4142135623730951,
+    "status": "single_group",
+    "target_slot": "T06",
+    "temporal_within_sd": 2.95710068216225,
+    "temporal_within_variance": 8.744444444444444
+  },
+  "contract_version": "ECO-ABUNDANCE-CONTRACT/1.0.0",
+  "dataset_id": "EDGE-SINGLE-GROUP",
+  "dataset_sha256": "8cd9489fb0d91500ba029b45a9e9a6e62eee6e2b2587a6dd48da8dd531bfaef7",
+  "decision": {
+    "action_tau": 0.1,
+    "alert_level": "action",
+    "missing_slots": [],
+    "recommend_update": true,
+    "relative_change": 0.7272727272727273,
+    "relative_ci95_low": 0.47529021375460395,
+    "requested_slots": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06"
+    ],
+    "scope_complete": true,
+    "threshold_margin_ci95_low": 0.3752902137546039
+  },
+  "report_id": "RPT-c18e6ef8ea4e2285",
+  "result_sha256": "78314ddc8634a9404e86b8a897c7bac702b7ec5ccf313b06c70fcf524ed2262d",
+  "scope": {
+    "area_id": "PA-EDGE",
+    "group_ids": [
+      "SOLO-1"
+    ],
+    "slots": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06"
+    ]
+  },
+  "scoped_canonical_observations": 18,
+  "slots": {
+    "T01": {
+      "between_sd": null,
+      "between_variance": null,
+      "bound_basis": "conservative_single_group_floor",
+      "bounds": {
+        "ci90": {
+          "half_width": 1.6448536269514722,
+          "high": 12.644853626951472,
+          "low": 9.355146373048528
+        },
+        "ci95": {
+          "half_width": 1.959963984540054,
+          "high": 12.959963984540053,
+          "low": 9.040036015459947
+        }
+      },
+      "canonical_observations": 3,
+      "count_max": 12,
+      "count_min": 10,
+      "group_count": 1,
+      "group_means": {
+        "SOLO-1": 11.0
+      },
+      "interval_width_ci95": 3.919927969080108,
+      "mean": 11.0,
+      "se": 1.0,
+      "se_basis": "conservative_single_group_floor",
+      "slot": "T01",
+      "status": "single_group",
+      "within_sd": 1.0,
+      "within_variance": 1.0
+    },
+    "T02": {
+      "between_sd": null,
+      "between_variance": null,
+      "bound_basis": "conservative_single_group_floor",
+      "bounds": {
+        "ci90": {
+          "half_width": 1.6448536269514722,
+          "high": 14.311520293618138,
+          "low": 11.021813039715195
+        },
+        "ci95": {
+          "half_width": 1.959963984540054,
+          "high": 14.626630651206721,
+          "low": 10.706702682126611
+        }
+      },
+      "canonical_observations": 3,
+      "count_max": 13,
+      "count_min": 12,
+      "group_count": 1,
+      "group_means": {
+        "SOLO-1": 12.666666666666666
+      },
+      "interval_width_ci95": 3.919927969080108,
+      "mean": 12.666666666666666,
+      "se": 1.0,
+      "se_basis": "conservative_single_group_floor",
+      "slot": "T02",
+      "status": "single_group",
+      "within_sd": 0.5773502691896257,
+      "within_variance": 0.3333333333333333
+    },
+    "T03": {
+      "between_sd": null,
+      "between_variance": null,
+      "bound_basis": "conservative_single_group_floor",
+      "bounds": {
+        "ci90": {
+          "half_width": 1.6448536269514722,
+          "high": 15.978186960284805,
+          "low": 12.688479706381862
+        },
+        "ci95": {
+          "half_width": 1.959963984540054,
+          "high": 16.29329731787339,
+          "low": 12.373369348793279
+        }
+      },
+      "canonical_observations": 3,
+      "count_max": 15,
+      "count_min": 14,
+      "group_count": 1,
+      "group_means": {
+        "SOLO-1": 14.333333333333334
+      },
+      "interval_width_ci95": 3.919927969080108,
+      "mean": 14.333333333333334,
+      "se": 1.0,
+      "se_basis": "conservative_single_group_floor",
+      "slot": "T03",
+      "status": "single_group",
+      "within_sd": 0.5773502691896257,
+      "within_variance": 0.3333333333333333
+    },
+    "T04": {
+      "between_sd": null,
+      "between_variance": null,
+      "bound_basis": "conservative_single_group_floor",
+      "bounds": {
+        "ci90": {
+          "half_width": 1.6448536269514722,
+          "high": 13.644853626951472,
+          "low": 10.355146373048528
+        },
+        "ci95": {
+          "half_width": 1.959963984540054,
+          "high": 13.959963984540053,
+          "low": 10.040036015459947
+        }
+      },
+      "canonical_observations": 3,
+      "count_max": 13,
+      "count_min": 11,
+      "group_count": 1,
+      "group_means": {
+        "SOLO-1": 12.0
+      },
+      "interval_width_ci95": 3.919927969080108,
+      "mean": 12.0,
+      "se": 1.0,
+      "se_basis": "conservative_single_group_floor",
+      "slot": "T04",
+      "status": "single_group",
+      "within_sd": 1.0,
+      "within_variance": 1.0
+    },
+    "T05": {
+      "between_sd": null,
+      "between_variance": null,
+      "bound_basis": "conservative_single_group_floor",
+      "bounds": {
+        "ci90": {
+          "half_width": 1.6448536269514722,
+          "high": 17.644853626951473,
+          "low": 14.355146373048528
+        },
+        "ci95": {
+          "half_width": 1.959963984540054,
+          "high": 17.959963984540053,
+          "low": 14.040036015459947
+        }
+      },
+      "canonical_observations": 3,
+      "count_max": 17,
+      "count_min": 15,
+      "group_count": 1,
+      "group_means": {
+        "SOLO-1": 16.0
+      },
+      "interval_width_ci95": 3.919927969080108,
+      "mean": 16.0,
+      "se": 1.0,
+      "se_basis": "conservative_single_group_floor",
+      "slot": "T05",
+      "status": "single_group",
+      "within_sd": 1.0,
+      "within_variance": 1.0
+    },
+    "T06": {
+      "between_sd": null,
+      "between_variance": null,
+      "bound_basis": "conservative_single_group_floor",
+      "bounds": {
+        "ci90": {
+          "half_width": 1.6448536269514722,
+          "high": 20.644853626951473,
+          "low": 17.355146373048527
+        },
+        "ci95": {
+          "half_width": 1.959963984540054,
+          "high": 20.959963984540053,
+          "low": 17.040036015459947
+        }
+      },
+      "canonical_observations": 3,
+      "count_max": 20,
+      "count_min": 18,
+      "group_count": 1,
+      "group_means": {
+        "SOLO-1": 19.0
+      },
+      "interval_width_ci95": 3.919927969080108,
+      "mean": 19.0,
+      "se": 1.0,
+      "se_basis": "conservative_single_group_floor",
+      "slot": "T06",
+      "status": "single_group",
+      "within_sd": 1.0,
+      "within_variance": 1.0
+    }
+  }
+}

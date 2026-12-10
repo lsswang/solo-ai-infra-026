@@ -1,0 +1,343 @@
+{
+  "area_id": "PA-INV",
+  "audit": {
+    "arbitrated_conflicts": 0,
+    "canonical_observations": 48,
+    "exact_duplicate_collapsed": 48,
+    "observation_ids": 48,
+    "observations_without_valid_version": 0,
+    "raw_rows": 96,
+    "superseded_excluded": 0,
+    "valid_rows": 96,
+    "void_excluded": 0
+  },
+  "change": {
+    "baseline_mean_paired": 15.5,
+    "baseline_slot": "T01",
+    "bounds": {
+      "ci90": {
+        "half_width": 5.154247047028158,
+        "high": 9.529247047028157,
+        "low": -0.7792470470281581
+      },
+      "ci95": {
+        "half_width": 6.141664166385522,
+        "high": 10.516664166385521,
+        "low": -1.7666641663855218
+      }
+    },
+    "delta": 4.375,
+    "delta_variance": 78.55357142857143,
+    "paired_deltas": {
+      "IV01": 3.0,
+      "IV02": 0.0,
+      "IV03": 26.0,
+      "IV04": 3.0,
+      "IV05": 0.0,
+      "IV06": 0.0,
+      "IV07": 3.0,
+      "IV08": 0.0
+    },
+    "paired_group_count": 8,
+    "relative_bounds": {
+      "ci90": {
+        "half_width": 0.33253206755020376,
+        "high": 0.6147901320663327,
+        "low": -0.05027400303407471
+      },
+      "ci95": {
+        "half_width": 0.39623639783132397,
+        "high": 0.6784944623474529,
+        "low": -0.11397833331519495
+      }
+    },
+    "relative_delta": 0.28225806451612906,
+    "se_basis": "paired_group_cluster",
+    "se_delta": 3.1335597056018303,
+    "status": "ok",
+    "target_slot": "T06",
+    "temporal_within_sd": 5.5640213275412,
+    "temporal_within_variance": 30.958333333333332
+  },
+  "contract_version": "ECO-ABUNDANCE-CONTRACT/1.0.0",
+  "dataset_id": "INV-DUP",
+  "dataset_sha256": "82748214f86b862e9f926a985630140c948e003ef428276d668f9c5c35e8185a",
+  "decision": {
+    "action_tau": 0.1,
+    "alert_level": "watch",
+    "missing_slots": [],
+    "recommend_update": false,
+    "relative_change": 0.28225806451612906,
+    "relative_ci95_low": -0.11397833331519495,
+    "requested_slots": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06"
+    ],
+    "scope_complete": true,
+    "threshold_margin_ci95_low": -0.21397833331519495
+  },
+  "report_id": "RPT-1c9aa2073149a350",
+  "result_sha256": "977f116bfdddcbca3ff797aac1e30698e78dcfac36a015a4eb651a6b49c3bc5e",
+  "scope": {
+    "area_id": "PA-INV",
+    "group_ids": [
+      "IV01",
+      "IV02",
+      "IV03",
+      "IV04",
+      "IV05",
+      "IV06",
+      "IV07",
+      "IV08"
+    ],
+    "slots": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06"
+    ]
+  },
+  "scoped_canonical_observations": 48,
+  "slots": {
+    "T01": {
+      "between_sd": 3.3380918415851206,
+      "between_variance": 11.142857142857142,
+      "bound_basis": "group_cluster_z",
+      "bounds": {
+        "ci90": {
+          "half_width": 1.9412458693702819,
+          "high": 17.44124586937028,
+          "low": 13.558754130629719
+        },
+        "ci95": {
+          "half_width": 2.3131371246416386,
+          "high": 17.81313712464164,
+          "low": 13.186862875358361
+        }
+      },
+      "canonical_observations": 8,
+      "count_max": 20,
+      "count_min": 12,
+      "group_count": 8,
+      "group_means": {
+        "IV01": 12.0,
+        "IV02": 16.0,
+        "IV03": 20.0,
+        "IV04": 12.0,
+        "IV05": 16.0,
+        "IV06": 20.0,
+        "IV07": 12.0,
+        "IV08": 16.0
+      },
+      "interval_width_ci95": 4.626274249283277,
+      "mean": 15.5,
+      "se": 1.1801936887041646,
+      "se_basis": "group_cluster_between_group_means",
+      "slot": "T01",
+      "status": "ok",
+      "within_sd": null,
+      "within_variance": null
+    },
+    "T02": {
+      "between_sd": 2.3145502494313788,
+      "between_variance": 5.357142857142857,
+      "bound_basis": "group_cluster_z",
+      "bounds": {
+        "ci90": {
+          "half_width": 1.3460118308263886,
+          "high": 19.096011830826388,
+          "low": 16.403988169173612
+        },
+        "ci95": {
+          "half_width": 1.6038720211682242,
+          "high": 19.353872021168225,
+          "low": 16.146127978831775
+        }
+      },
+      "canonical_observations": 8,
+      "count_max": 20,
+      "count_min": 15,
+      "group_count": 8,
+      "group_means": {
+        "IV01": 15.0,
+        "IV02": 19.0,
+        "IV03": 20.0,
+        "IV04": 15.0,
+        "IV05": 19.0,
+        "IV06": 20.0,
+        "IV07": 15.0,
+        "IV08": 19.0
+      },
+      "interval_width_ci95": 3.2077440423364485,
+      "mean": 17.75,
+      "se": 0.8183170883849714,
+      "se_basis": "group_cluster_between_group_means",
+      "slot": "T02",
+      "status": "ok",
+      "within_sd": null,
+      "within_variance": null
+    },
+    "T03": {
+      "between_sd": 2.1339098923270936,
+      "between_variance": 4.553571428571429,
+      "bound_basis": "group_cluster_z",
+      "bounds": {
+        "ci90": {
+          "half_width": 1.2409615914346084,
+          "high": 18.61596159143461,
+          "low": 16.13403840856539
+        },
+        "ci95": {
+          "half_width": 1.4786969402968642,
+          "high": 18.853696940296864,
+          "low": 15.896303059703136
+        }
+      },
+      "canonical_observations": 8,
+      "count_max": 19,
+      "count_min": 14,
+      "group_count": 8,
+      "group_means": {
+        "IV01": 18.0,
+        "IV02": 19.0,
+        "IV03": 14.0,
+        "IV04": 18.0,
+        "IV05": 19.0,
+        "IV06": 14.0,
+        "IV07": 18.0,
+        "IV08": 19.0
+      },
+      "interval_width_ci95": 2.9573938805937283,
+      "mean": 17.375,
+      "se": 0.7544510776527718,
+      "se_basis": "group_cluster_between_group_means",
+      "slot": "T03",
+      "status": "ok",
+      "within_sd": null,
+      "within_variance": null
+    },
+    "T04": {
+      "between_sd": 2.416461403433896,
+      "between_variance": 5.839285714285714,
+      "bound_basis": "group_cluster_z",
+      "bounds": {
+        "ci90": {
+          "half_width": 1.4052776078447353,
+          "high": 17.280277607844734,
+          "low": 14.469722392155266
+        },
+        "ci95": {
+          "half_width": 1.6744915502062132,
+          "high": 17.549491550206213,
+          "low": 14.200508449793787
+        }
+      },
+      "canonical_observations": 8,
+      "count_max": 18,
+      "count_min": 13,
+      "group_count": 8,
+      "group_means": {
+        "IV01": 18.0,
+        "IV02": 13.0,
+        "IV03": 17.0,
+        "IV04": 18.0,
+        "IV05": 13.0,
+        "IV06": 17.0,
+        "IV07": 18.0,
+        "IV08": 13.0
+      },
+      "interval_width_ci95": 3.3489831004124264,
+      "mean": 15.875,
+      "se": 0.8543481224218348,
+      "se_basis": "group_cluster_between_group_means",
+      "slot": "T04",
+      "status": "ok",
+      "within_sd": null,
+      "within_variance": null
+    },
+    "T05": {
+      "between_sd": 9.054399088682963,
+      "between_variance": 81.98214285714286,
+      "bound_basis": "group_cluster_z",
+      "bounds": {
+        "ci90": {
+          "half_width": 5.265527632154468,
+          "high": 26.640527632154466,
+          "low": 16.109472367845534
+        },
+        "ci95": {
+          "half_width": 6.274263162096978,
+          "high": 27.64926316209698,
+          "low": 15.100736837903021
+        }
+      },
+      "canonical_observations": 8,
+      "count_max": 43,
+      "count_min": 16,
+      "group_count": 8,
+      "group_means": {
+        "IV01": 21.0,
+        "IV02": 16.0,
+        "IV03": 43.0,
+        "IV04": 21.0,
+        "IV05": 16.0,
+        "IV06": 17.0,
+        "IV07": 21.0,
+        "IV08": 16.0
+      },
+      "interval_width_ci95": 12.548526324193956,
+      "mean": 21.375,
+      "se": 3.2012134975885096,
+      "se_basis": "group_cluster_between_group_means",
+      "slot": "T05",
+      "status": "ok",
+      "within_sd": null,
+      "within_variance": null
+    },
+    "T06": {
+      "between_sd": 10.682930309610748,
+      "between_variance": 114.125,
+      "bound_basis": "group_cluster_z",
+      "bounds": {
+        "ci90": {
+          "half_width": 6.212589503365717,
+          "high": 26.087589503365717,
+          "low": 13.662410496634283
+        },
+        "ci95": {
+          "half_width": 7.402756985675312,
+          "high": 27.27775698567531,
+          "low": 12.472243014324688
+        }
+      },
+      "canonical_observations": 8,
+      "count_max": 46,
+      "count_min": 15,
+      "group_count": 8,
+      "group_means": {
+        "IV01": 15.0,
+        "IV02": 16.0,
+        "IV03": 46.0,
+        "IV04": 15.0,
+        "IV05": 16.0,
+        "IV06": 20.0,
+        "IV07": 15.0,
+        "IV08": 16.0
+      },
+      "interval_width_ci95": 14.805513971350624,
+      "mean": 19.875,
+      "se": 3.776986232434532,
+      "se_basis": "group_cluster_between_group_means",
+      "slot": "T06",
+      "status": "ok",
+      "within_sd": null,
+      "within_variance": null
+    }
+  }
+}

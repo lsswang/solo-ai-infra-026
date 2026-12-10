@@ -1,0 +1,8 @@
+{
+  "area_id": "PA-EDGE",
+  "contract_version": "ECO-ABUNDANCE-CONTRACT/1.0.0",
+  "dataset_id": "EDGE-NO-DATA",
+  "description": "完全没有任何录入行。",
+  "entries": [],
+  "kind": "edge_no_data"
+}

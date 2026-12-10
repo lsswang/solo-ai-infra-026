@@ -1,0 +1,47 @@
+{
+  "coverage_slot_ci90": 0.8833333333333333,
+  "coverage_slot_ci95": 0.9458333333333333,
+  "limit_check": {
+    "rss_growth_within_64MiB": true,
+    "wall_within_22s": true
+  },
+  "limits": {
+    "rss_growth_kb_max": 65536,
+    "wall_seconds_max": 22.0
+  },
+  "manifest_seed_count": 40,
+  "pipeline": {
+    "dataset_count": 54,
+    "index_path": "/workspace/artifacts/reports_by_dataset.json",
+    "report_dir": "/workspace/artifacts/reports"
+  },
+  "reconciliation_max_abs_error": 7.105427357601002e-14,
+  "rss_baseline_kb_after_imports": 17200,
+  "rss_growth_kb": 19632,
+  "rss_peak_sampled_kb": 36832,
+  "ru_maxrss_kb": 36700,
+  "scenario_passed": true,
+  "stage_ok": {
+    "generate": true,
+    "pipeline": true,
+    "reference": true,
+    "unit_tests": true,
+    "verification": true
+  },
+  "stage_seconds": {
+    "generate": 0.8922099670016905,
+    "pipeline": 0.4841807750053704,
+    "reference": 0.31801529599761125,
+    "unit_tests": 0.06770718999905512,
+    "verification": 1.3810293249989627
+  },
+  "unit_tests": {
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "successful": true,
+    "tests_run": 22
+  },
+  "verification_passed": true,
+  "wall_seconds": 3.149410172001808
+}
